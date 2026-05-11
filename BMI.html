@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>BMI Calculator</title>
+
+
+
+    <div class="BMI-box">
+      <h1>Body Mass Index</h1>
+      <p class="height-line" >Enter Your Height :</p>
+
+
+      <p class="input-bar">  <input  id="height-bar" placeholder="Enter Your Height"> <select id="unit">
+        <option value="kgcm">kg/cm</option>
+        <option value="kgm">kg/m</option>
+        <option value="lbsin">lbs/in</option>
+        <option value="kgft">kg/ft</option>
+      </select>
+      </p>
+
+
+      <p class="weight-line" >Enter Your Weight :</p>
+
+
+      <p class="input-bar" ><input id="weight-bar" placeholder="Enter Your Weight"></p>
+
+
+      <button class="calculate-button" onclick="calculation();">Calculate</button>
+
+
+      <p class="result-box" ><span class="bmi-value" id="bmi-value" ></span></p>
+
+
+      <p class="result-bar">Weight condition:<span id="BMI" ></span></p>
+    </div>
+
+    <link rel="stylesheet" href="BMI.css" >
+  </head>
+
+  <body>
+    <script src="BMI.js" ></script>
+  </body>
+
+</html>
